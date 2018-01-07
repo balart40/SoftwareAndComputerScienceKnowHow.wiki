@@ -5,4 +5,4 @@
 <br />
 
 * Table of contents
-    * [Object Oriented programming])https://github.com/balart40/BasicsOfComputerScience/wiki/Object-Oriented-Programming)
+    * [Object Oriented programming](https://github.com/balart40/BasicsOfComputerScience/wiki/Object-Oriented-Programming)
