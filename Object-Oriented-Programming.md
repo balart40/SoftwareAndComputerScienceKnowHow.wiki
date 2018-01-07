@@ -58,6 +58,7 @@ The main characteristics of Object Oriented Languages are listed below
 ```
 triangleClassInstanceObject.area()
 ```
+
             * And write the functions for the equilateral area which receives 1 side as argument
 ```
 triangleClassInstanceObject.area(side)
