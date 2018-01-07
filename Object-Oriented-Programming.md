@@ -19,3 +19,5 @@
 <br />
 
 ## object oriented programming paradigm
+* "The world can be seen/abstracted as a set of **objects** .
+    * The concept of an object is that it has attributes and behavior (functions)
