@@ -53,8 +53,13 @@ The main characteristics of Object Oriented Languages are listed below
             * Each class will inherit the function or area from polygon, but on each one you will overwrite the function of area defining it based on the objet properties (sides, base, height, etc.) 
         * Overloading
             * When the arguments of the object's function changes the function will behave accordingly
-            * In this case you can define 3 areas functions for the triangle class
+            * In this case you can define 2 area functions for the triangle class
             * normal area which could be called as follows
 ```
 triangleClassInstanceObject.area()
 ```
+            * And write the functions for the equilateral area which receives 1 side as argument
+```
+triangleClassInstanceObject.area(side)
+``` 
+           
