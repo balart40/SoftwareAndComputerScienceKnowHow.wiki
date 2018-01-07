@@ -4,7 +4,7 @@
 
 * Table Of Contents
     * Theory
-        * [Object Oriented Programming Paradigm](#Object-Oriented-Programming-Paradigm)
+        * [Object Oriented Programming Paradigm](#object-oriented-programming-paradigm)
         * OOP Main Characteristics
 
 <br />
@@ -18,4 +18,4 @@
 <br />
 <br />
 
-## Object Oriented Programming Paradigm
+## object oriented programming paradigm
