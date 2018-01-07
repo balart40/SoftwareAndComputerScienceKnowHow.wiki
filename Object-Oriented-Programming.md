@@ -5,7 +5,7 @@
 * Table Of Contents
     * Theory
         * [Object Oriented Programming Paradigm](#object-oriented-programming-paradigm)
-        * [OOP Main Characteristics](#oop-main-characteristics)
+        * [OOL Main Characteristics](#ool-main-characteristics)
 
 <br />
 <br />
@@ -24,6 +24,11 @@
 
 <br />
 
-## oop main characteristics
+## ool main characteristics
+The main characteristics of Object Oriented Languages are listed below
 1. Abstraction
     * The **abstraction** process consists in the following 
+        1. Identify the object
+        2. Identify it's attributes
+        3. Identify it's behavior or "actions"
+            * Algorithms of structured programing 
