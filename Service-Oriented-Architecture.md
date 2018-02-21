@@ -32,6 +32,17 @@
 * SOA is technology agnostic, therefore you can build a service with any language with standards such as
     * CORBA
     * Remote Procedure calls (RPC)
+    * XML
+* Examples of SOA implementations
+    * client/server development model
+    * Web Services
+        * Technology options:
+            * SOAP
+            * Web Service Definition Language (WSDL)
+            * XML
+            * REST
+
+
 
 ## links
 * SOA, Web services and RESTful Systems
