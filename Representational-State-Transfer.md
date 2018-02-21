@@ -22,3 +22,16 @@
 <br />
 
 ##  what does rest stands for
+* REST stands for REpresentational State Transfer
+
+<br />
+
+## origins of rest
+* Described by [Roy Fielding](https://en.wikipedia.org/wiki/Roy_Fielding) in his doctoral dissertation (see l
+
+
+
+
+## links
+* Roy Fielding doctoral dissertation of REST "Architectural Styles and the Design of Network-based Software Architectures"
+    * https://www.ics.uci.edu/%7Efielding/pubs/dissertation/top.htm    
