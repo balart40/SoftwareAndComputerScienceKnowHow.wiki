@@ -5,4 +5,6 @@
 <br />
 
 * Table of contents
-    * [Object Oriented programming](https://github.com/balart40/BasicsOfComputerScience/wiki/Object-Oriented-Programming)
+    * Paradigms
+        * [Object Oriented programming](https://github.com/balart40/BasicsOfComputerScience/wiki/Object-Oriented-Programming)
+        * Service Oriented Architecture
