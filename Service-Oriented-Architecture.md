@@ -38,8 +38,7 @@
     * Web Services
         * Technology options:
             * SOAP
-            * Web Service Definition Language (WSDL)
-            * XML
+                * Web Service Definition Language (WSDL, XML based)
             * REST
 
 
