@@ -39,7 +39,7 @@
         * Technology options:
             * SOAP
                 * Web Service Definition Language (WSDL, XML based)
-            * REST
+            * [REST](https://github.com/balart40/SoftwareAndComputerScienceKnowHow/wiki/REpresentational-State-Transfer)
 
 
 
