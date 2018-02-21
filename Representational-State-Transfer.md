@@ -3,7 +3,8 @@
 
 
 * **Table Of Contents**
-    *  [What does REST stands for?](#what-does-rest-stands-for)
+    * [What does REST stands for?](#what-does-rest-stands-for)
+    * [Links](#links)
 
 <br />
 <br />
@@ -27,7 +28,7 @@
 <br />
 
 ## origins of rest
-* Described by [Roy Fielding](https://en.wikipedia.org/wiki/Roy_Fielding) in his doctoral dissertation (see l
+* Described by [Roy Fielding](https://en.wikipedia.org/wiki/Roy_Fielding) in his doctoral dissertation (see [links](#links) section)
 
 
 
