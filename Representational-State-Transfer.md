@@ -34,8 +34,9 @@
 
 ## restful systems
 * A system that conforms the following is said to be "RESTful"
+
 | Description   | Architectural Constraint      | 
-| ------------- |:-----------------------------:| 
+| ------------- | -----------------------------:| 
 | PDU           |  Protocol/Packet Data Unit    | 
 | PSDU          |  Protocol service Data Unit   | 
 | RTS/CTS       |  RequestToSend ClearToSend    | 
