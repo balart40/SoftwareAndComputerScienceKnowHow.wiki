@@ -33,11 +33,20 @@
 
 
 ## restful systems
-* A system that conforms the following is said to be "RESTful"
-
+* Except for the requirement that REST is based on HTTP, a system that conforms the following principals is said to be "RESTful"
+    * All component of the system communicate through interfaces with defined methods and dynamic code
+    * Each component is uniquely identified through a hypermedia link (URL)
+    * A client/server architecture is followed
+    * All communication is stateless
+    * Architecture is tiered, and data can be cached at any layer
+* The formal REST architectural contraints are as follows
+    * **client-server architecture**
+         * Separate the UI concerns from data storage concerns
+    *****
+* We can try to map the aforementioned principals with the REST architectural constraints previously seen
 | Description   | [Architectural Constraint](#links)      | 
 | ------------- | -----------------------------:| 
-| asd           |  Code on Demand               | 
+| All component|  Code on Demand               | 
 | NA            |  NA                           | 
 | NA            |  NA                           | 
 | NA            |  NA                           | 
