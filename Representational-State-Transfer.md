@@ -47,7 +47,7 @@
 * We can try to map the aforementioned principals with the REST architectural constraints previously seen
 | Description   | [Architectural Constraint](#links)      | 
 | ------------- | -----------------------------:| 
-| All component|  Code on Demand               | 
+| All component |  Code on Demand               | 
 | NA            |  NA                           | 
 | NA            |  NA                           | 
 | NA            |  NA                           | 
