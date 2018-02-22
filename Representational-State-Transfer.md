@@ -42,7 +42,8 @@
 * The formal REST architectural contraints are as follows
     * **client-server architecture**
          * Separate the UI concerns from data storage concerns
-    *****
+    * **Statelessness**
+
 * We can try to map the aforementioned principals with the REST architectural constraints previously seen
 | Description   | [Architectural Constraint](#links)      | 
 | ------------- | -----------------------------:| 
