@@ -43,6 +43,18 @@
     * **client-server architecture**
          * Separate the UI concerns from data storage concerns
     * **Statelessness**
+         * That is, each request contains all of the information necessary for a connector to understand the request.
+         * Interactions can be processed in parallel
+    * **Cacheability**
+         * Client/Server responses must define themselves as cacheable
+         * A cache may be used by a client to avoid repetition of network communication
+         * A cache may be used by a server to avoid repeating the process of generating a response
+    * **Layered system**
+         * Allow intermediaries like proxies, gateways, and firewalls to be introduced at various points in the communication without changing the interfaces between components
+         * With the aforementioned a client cannot ordinarily tell whether it is connected directly to the end server or an intermediary along the way.
+    * **Code on demand (optional )**
+         * Allows client functionality to be extended by downloading and executing code in the form of applets or scripts transferred by the server
+    * **Uniform Interface**
 
 * We can try to map the aforementioned principals with the REST architectural constraints previously seen
 
