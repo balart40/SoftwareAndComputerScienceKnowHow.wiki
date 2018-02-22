@@ -45,6 +45,7 @@
     * **Statelessness**
 
 * We can try to map the aforementioned principals with the REST architectural constraints previously seen
+
 | Principals                             | [Architectural Constraint](#links)      | 
 | -------------------------------------- | ---------------------------------------:| 
 | All component |  Code on Demand               | 
