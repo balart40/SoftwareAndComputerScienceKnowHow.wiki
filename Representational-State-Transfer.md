@@ -59,9 +59,16 @@
          * Implementations are decoupled from the services they provide
          * 4 Interface constraints
              * Identification of resources
+                 * Any information that can be named can be a resource: a document or image, a temporal service.
+                 * REST uses a resource identifier to identify the particular resource involved in an interaction between components.
+                 * Individual resources are identified in requests, for example using URIs in Web-based REST systems.
+                 * The server may send data from its database as HTML, XML or JSON, none of which are the server's internal representation.
              * Manipulation of resources through representations
+                 * When a client holds a representation of a resource, including any metadata attached, it has enough information to modify or delete the resource
              * self-descriptive messages
+                 * Each message includes enough information to describe how to process the message.
              * hypermedia as the engine of application state
+                 * [HATEOAS](https://en.wikipedia.org/wiki/HATEOAS)
 * We can try to map the aforementioned principals with the REST architectural constraints previously seen
 
 | Principals                             | [Architectural Constraint](#links)      | 
