@@ -55,7 +55,13 @@
     * **Code on demand (optional )**
          * Allows client functionality to be extended by downloading and executing code in the form of applets or scripts transferred by the server
     * **Uniform Interface**
-
+         * Distinguishes REST architectural style from other network-based styles
+         * Implementations are decoupled from the services they provide
+         * 4 Interface constraints
+             * Identification of resources
+             * Manipulation of resources through representations
+             * self-descriptive messages
+             * hypermedia as the engine of application state
 * We can try to map the aforementioned principals with the REST architectural constraints previously seen
 
 | Principals                             | [Architectural Constraint](#links)      | 
