@@ -5,6 +5,7 @@
 * **Table Of Contents**
     * [What does REST stands for?](#what-does-rest-stands-for)
     * [RESTful Systems](#restful-systems)
+    * [What is REST](#what-is-rest)
     * [Links](#links)
 
 <br />
@@ -70,6 +71,11 @@
              * **hypermedia as the engine of application state**
                  * [HATEOAS](https://en.wikipedia.org/wiki/HATEOAS)
                  * Having accessed an initial URI for the REST application a REST client should then be able to use server-provided links dynamically to discover all the available actions and resources it needs
+
+## what-is-rest
+* Can be described as technology and platform-independent architecture, where loosely coupled components communicate via interfaces over standard web protocols.
+* Differs form other SW architectures in that it marries concepts of SW architecture (interfaces, components, connectors, patterns, etc.) with those of Network Architecture (portability, BW, throughput, protocol latencies, etc.).
+* This makes REST ideal for distributed software systems.
 
 ## links
 * Roy Fielding doctoral dissertation of REST "Architectural Styles and the Design of Network-based Software Architectures"
