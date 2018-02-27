@@ -80,9 +80,12 @@
 ```
 http://humanresources.com/benefits?user=<USER_SSID>&type=full_time_employee.
 ```
+* The aforementioned code 
 
 ## links
-* Roy Fielding doctoral dissertation of REST "Architectural Styles and the Design of Network-based Software Architectures"
+* **Roy Fielding doctoral dissertation of REST "Architectural Styles and the Design of Network-based Software Architectures"**
     * https://www.ics.uci.edu/%7Efielding/pubs/dissertation/top.htm    
-* REST Architectural Constraints
+* **REST Architectural Constraints**
     * https://en.wikipedia.org/wiki/Representational_state_transfer#Architectural_constraints
+* **SOA, Web Services and RESTful Systems**
+    * http://www.drdobbs.com/web-development/soa-web-services-and-restful-systems/199902676?pgno=2
