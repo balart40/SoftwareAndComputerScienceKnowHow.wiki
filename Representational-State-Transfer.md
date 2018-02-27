@@ -80,7 +80,12 @@
 ```
 http://humanresources.com/benefits?user=<USER_SSID>&type=full_time_employee.
 ```
-* The aforementioned code 
+* The aforementioned query could be parsed by a web application with a Java Servlet
+* The Java Servelt doPost would return a human readable text
+```
+http://humanresources.com/benefits?user=<USER_SSID>&type=full_time_employee.
+```
+
 
 ## links
 * **Roy Fielding doctoral dissertation of REST "Architectural Styles and the Design of Network-based Software Architectures"**
