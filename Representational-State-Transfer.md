@@ -76,6 +76,10 @@
 * Can be described as technology and platform-independent architecture, where loosely coupled components communicate via interfaces over standard web protocols.
 * Differs form other SW architectures in that it marries concepts of SW architecture (interfaces, components, connectors, patterns, etc.) with those of Network Architecture (portability, BW, throughput, protocol latencies, etc.).
 * This makes REST ideal for distributed software systems.
+* With REST you use the same mechanism used to request a web page (HTTP query URL), for example the request for an employee's benefits information from a HR web service
+```
+http://humanresources.com/benefits?user=<USER_SSID>&type=full_time_employee.
+```
 
 ## links
 * Roy Fielding doctoral dissertation of REST "Architectural Styles and the Design of Network-based Software Architectures"
