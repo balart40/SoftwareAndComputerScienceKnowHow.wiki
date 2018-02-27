@@ -82,8 +82,31 @@ http://humanresources.com/benefits?user=<USER_SSID>&type=full_time_employee.
 ```
 * The aforementioned query could be parsed by a web application with a Java Servlet
 * The Java Servelt doPost would return a human readable text
-```
-http://humanresources.com/benefits?user=<USER_SSID>&type=full_time_employee.
+```java
+protected void doPost( HttpServletRequest req, HttpServletResponse resp)
+  throws ServletException, IOException
+{
+    ServletOutputStream out = resp.getOutputStream();
+    String response;
+ 
+    String userSSID = req.getParameter("user");
+    String userType = req.getParameter("type");
+    if ( userType.equals("full_time_employee")) {
+        Employee emp = lookupUser(userSSID);
+        String medPlan = emp.getMedicalPlan();
+        String dntPlan = emp.getDentalPlan();
+        String retPlan = emp.getRetirementPlan();
+        Response = "User " + emp.getFullName() +
+                   " has medical plan: " + medPlan +
+                   ", and dental plan: " + dntPlan +
+                   ", and retirement plan: " + retPlan;
+    }
+    else {
+        // ...
+    }
+    // Output the response from the worker
+    out.println(response);
+}
 ```
 
 
