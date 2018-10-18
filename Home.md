@@ -9,4 +9,4 @@
         * [Object Oriented programming](https://github.com/balart40/BasicsOfComputerScience/wiki/Object-Oriented-Programming)
         * [Service Oriented Architecture](https://github.com/balart40/SoftwareAndComputerScienceKnowHow/wiki/Service-Oriented-Architecture)
     * Miscelaneous Knowhow
-        * The Hashtag
+        * [The Hashtag](https://github.com/balart40/SoftwareAndComputerScienceKnowHow/wiki/theHashtag)
